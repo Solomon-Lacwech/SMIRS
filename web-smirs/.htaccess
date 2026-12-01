@@ -1,0 +1,5 @@
+Options -Indexes
+
+<FilesMatch "^(config\.php|schema\.sql|README\.md|\.env(\..*)?|.*\.(sql|log|ini|bak|old|dist))$">
+    Require all denied
+</FilesMatch>
