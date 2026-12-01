@@ -25,7 +25,7 @@ SMIRS (School Management Information and Reporting System) is a cross-platform s
 
 ## Run locally with XAMPP
 
-1. Clone this repository into your XAMPP web root, for example `C:\\xampp\\htdocs\\SMIRS` on Windows.
+1. Clone this repository into your XAMPP web root, for example `C:\xampp\htdocs\SMIRS` on Windows.
 2. Start Apache and MySQL from the XAMPP Control Panel.
 3. In phpMyAdmin, create/select the database and import [`backend/database/schema.sql`](backend/database/schema.sql).
 4. Check that the API is responding at `http://localhost/SMIRS/backend/api/index.php?action=health`.
