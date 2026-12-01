@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "SMIRS",
+    "slug": "SMIRS",
+    "scheme": "smirs",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./frontend/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./frontend/assets/android-icon-foreground.png",
+        "backgroundImage": "./frontend/assets/android-icon-background.png",
+        "monochromeImage": "./frontend/assets/android-icon-monochrome.png"
+      },
+      "package": "com.anonymous.SMIRS"
+    },
+    "web": {
+      "favicon": "./frontend/assets/favicon.png"
+    },
+    "extra": {
+      "router": {
+        "root": "frontend/src/app"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      "expo-secure-store"
+    ]
+  }
+}
